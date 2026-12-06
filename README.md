@@ -216,6 +216,11 @@ Wapliss WhatsApp engine  --->  WhatsApp
 Perplexity side, custom connectors need a paid plan, and plugin skills need a
 plan that includes Perplexity Computer.
 
+**Which server URL should I use?** `https://wapliss.com/mcp/v1` is the recommended URL for new
+MCP clients (fixed English tool definitions). `https://wapliss.com/mcp` is the same server, with the same 16
+tools and the same OAuth sign-in; it stays available for connectors that already use it, such as the Claude
+and ChatGPT plugins.
+
 **Does it use the official WhatsApp Business Platform?** No. Wapliss links
 your number as a WhatsApp linked device, like WhatsApp Web, so it works with
 your personal or business number without a Meta Business account. Use it for
@@ -284,8 +289,8 @@ the same 16 tools, voice-note transcripts and photo descriptions.
 | DeepSeek | DeepSeek Harness (dsh) | dsh bundle | [github.com/proteuscrypto/wapliss-for-deepseek](https://github.com/proteuscrypto/wapliss-for-deepseek) | [Guide](https://wapliss.com/en/deepseek) |
 | GitHub Copilot | VS Code, Copilot CLI, Copilot app | Agent Plugins 1.0 | [github.com/proteuscrypto/wapliss-for-copilot](https://github.com/proteuscrypto/wapliss-for-copilot) | [Guide](https://wapliss.com/en/copilot) |
 | Grok | Grok Build, grok.com connectors, xAI API | Grok Build plugin / custom MCP connector | [github.com/proteuscrypto/wapliss-for-grok](https://github.com/proteuscrypto/wapliss-for-grok) | [Guide](https://wapliss.com/en/grok) |
-| Microsoft 365 Copilot | Microsoft 365 Copilot (work accounts), Teams, Outlook | Declarative agent with a remote MCP action | [github.com/proteuscrypto/wapliss-for-m365-copilot](https://github.com/proteuscrypto/wapliss-for-m365-copilot) | [Guide](https://wapliss.com/en/whatsapp-mcp) |
 | **Perplexity** | Perplexity web, desktop and mobile, Perplexity Computer | Custom plugin / custom remote connector | this repository | [Guide](https://wapliss.com/en/perplexity) |
+| Microsoft 365 Copilot | Microsoft 365 Copilot (work accounts), Teams, Outlook | Declarative agent with a remote MCP action | [github.com/proteuscrypto/wapliss-for-m365-copilot](https://github.com/proteuscrypto/wapliss-for-m365-copilot) | [Guide](https://wapliss.com/en/whatsapp-mcp) |
 | Any MCP client | Clients with remote MCP (Streamable HTTP) | OAuth 2.1, or a personal API key | [wapliss.com/en/whatsapp-mcp](https://wapliss.com/en/whatsapp-mcp) | [Guide](https://wapliss.com/en/whatsapp-mcp) |
 
 ## Credits and support
