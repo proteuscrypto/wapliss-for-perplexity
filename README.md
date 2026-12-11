@@ -32,6 +32,12 @@
 
 ---
 
+## Wapliss for Perplexity | Wapliss para Perplexity
+
+**English:** Connect your own WhatsApp to Perplexity Computer using the Wapliss MCP server. Ask Perplexity to find and summarize chats, then send messages or supported media with your confirmation. [Create a free Wapliss account](https://wapliss.com/?utm_source=github&utm_medium=readme&utm_campaign=wapliss-for-perplexity) and follow the [Perplexity setup guide](https://wapliss.com/en/perplexity).
+
+**Español:** Conecta tu propio WhatsApp con Perplexity Computer mediante el servidor MCP de Wapliss. Pide a Perplexity que busque y resuma chats, y que envíe mensajes o archivos compatibles con tu confirmación. [Crea una cuenta gratuita](https://wapliss.com/?utm_source=github&utm_medium=readme&utm_campaign=wapliss-for-perplexity) y consulta la [guía de configuración para Perplexity](https://wapliss.com/en/perplexity).
+
 ## What is Wapliss?
 
 [Wapliss](https://wapliss.com/), by [NetDigitalTech LLC](https://netdigitaltech.com/), is a WhatsApp gateway for AI assistants. You
