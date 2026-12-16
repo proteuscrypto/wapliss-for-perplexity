@@ -30,6 +30,8 @@
 > **📘 Step-by-step guide:** [WhatsApp + Perplexity (English)](https://wapliss.com/en/perplexity?utm_source=github&utm_medium=readme&utm_campaign=wapliss-for-perplexity)  
 > **More:** [Pricing (free plan)](https://wapliss.com/pricing?utm_source=github&utm_medium=readme&utm_campaign=wapliss-for-perplexity) · [Security & privacy](https://wapliss.com/en/security?utm_source=github&utm_medium=readme&utm_campaign=wapliss-for-perplexity) · [All assistants](https://wapliss.com/en/whatsapp-mcp?utm_source=github&utm_medium=readme&utm_campaign=wapliss-for-perplexity)
 
+> **Main repository:** [proteuscrypto/wapliss](https://github.com/proteuscrypto/wapliss): every assistant, the full tool list, plans and FAQ. Also listed in the [official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.proteuscrypto/wapliss) as `io.github.proteuscrypto/wapliss`.
+
 ---
 
 ## What is Wapliss?
