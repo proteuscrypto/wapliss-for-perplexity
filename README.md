@@ -30,7 +30,7 @@
 > **📘 Step-by-step guide:** [WhatsApp + Perplexity (English)](https://wapliss.com/en/perplexity?utm_source=github&utm_medium=readme&utm_campaign=wapliss-for-perplexity)  
 > **More:** [Pricing (free plan)](https://wapliss.com/pricing?utm_source=github&utm_medium=readme&utm_campaign=wapliss-for-perplexity) · [Security & privacy](https://wapliss.com/en/security?utm_source=github&utm_medium=readme&utm_campaign=wapliss-for-perplexity) · [All assistants](https://wapliss.com/en/whatsapp-mcp?utm_source=github&utm_medium=readme&utm_campaign=wapliss-for-perplexity)
 
-> **Main repository:** [proteuscrypto/wapliss](https://github.com/proteuscrypto/wapliss): every assistant, the full tool list, plans and FAQ. Also listed in the [official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.proteuscrypto/wapliss) as `io.github.proteuscrypto/wapliss`.
+> **Main repository:** [wapliss/wapliss](https://github.com/wapliss/wapliss): every assistant, the full tool list, plans and FAQ. Also listed in the [official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.wapliss/wapliss) as `io.github.wapliss/wapliss`.
 
 ---
 
@@ -51,7 +51,7 @@ data, messages or credentials.
 
 | Surface | How | What you need |
 | --- | --- | --- |
-| Perplexity Computer (plugin) | **Plugins → Add custom → Import plugin from GitHub** → `https://github.com/proteuscrypto/wapliss-for-perplexity`, or upload the `.zip` | The Plugins page, and a plan that includes Perplexity Computer for the skill |
+| Perplexity Computer (plugin) | **Plugins → Add custom → Import plugin from GitHub** → `https://github.com/wapliss/whatsapp-for-perplexity`, or upload the `.zip` | The Plugins page, and a plan that includes Perplexity Computer for the skill |
 | Perplexity (connector only) | **Plugins → Add custom → Connector → Remote** (or **Customize → Connectors → + Custom connector**) with the values below | A paid plan (Pro, Max or Enterprise) |
 | Perplexity organizations | An admin adds the connector in **Organization settings → Connectors**, or the plugin in **Organization settings → Plugins and skills** | Admin role |
 | Perplexity Agent API | Project **Add custom connector** → URL `https://wapliss.com/mcp/v1`, auth **API Key** (a personal Wapliss API key) | Not tested yet |
@@ -65,11 +65,11 @@ data, messages or credentials.
    select **Add custom → Import plugin from GitHub** and paste:
 
    ```text
-   https://github.com/proteuscrypto/wapliss-for-perplexity
+   https://github.com/wapliss/whatsapp-for-perplexity
    ```
 
    Or download the `.zip` from the
-   [releases](https://github.com/proteuscrypto/wapliss-for-perplexity/releases)
+   [releases](https://github.com/wapliss/whatsapp-for-perplexity/releases)
    and select **Add custom → Upload plugin or skill**.
 3. Open the plugin and select **Connect** next to `wapliss`. Sign in to
    Wapliss in the browser and approve access (OAuth, no keys to copy).
@@ -285,14 +285,14 @@ the same 16 tools, voice-note transcripts and photo descriptions.
 
 | Assistant | Where it works | Format | Get it | Guide |
 | --- | --- | --- | --- | --- |
-| Claude | Claude.ai, Claude Desktop, Claude Code | Custom connector / Claude plugin | [github.com/proteuscrypto/wapliss-whatsapp-for-claude](https://github.com/proteuscrypto/wapliss-whatsapp-for-claude) | [Guide](https://wapliss.com/en/claude) |
-| ChatGPT | ChatGPT web and desktop | ChatGPT plugin (Agent Plugins) / custom MCP connector | [github.com/proteuscrypto/wapliss-for-chatgpt](https://github.com/proteuscrypto/wapliss-for-chatgpt) | [Guide](https://wapliss.com/en/chatgpt) |
-| Gemini | Gemini app, Gemini CLI, Antigravity | Connected app, Gemini CLI extension, Antigravity plugin | [github.com/proteuscrypto/wapliss-for-gemini](https://github.com/proteuscrypto/wapliss-for-gemini) | [Guide](https://wapliss.com/en/gemini) |
-| DeepSeek | DeepSeek Harness (dsh) | dsh bundle | [github.com/proteuscrypto/wapliss-for-deepseek](https://github.com/proteuscrypto/wapliss-for-deepseek) | [Guide](https://wapliss.com/en/deepseek) |
-| GitHub Copilot | VS Code, Copilot CLI, Copilot app | Agent Plugins 1.0 | [github.com/proteuscrypto/wapliss-for-copilot](https://github.com/proteuscrypto/wapliss-for-copilot) | [Guide](https://wapliss.com/en/copilot) |
-| Grok | Grok Build, grok.com connectors, xAI API | Grok Build plugin / custom MCP connector | [github.com/proteuscrypto/wapliss-for-grok](https://github.com/proteuscrypto/wapliss-for-grok) | [Guide](https://wapliss.com/en/grok) |
+| Claude | Claude.ai, Claude Desktop, Claude Code | Custom connector / Claude plugin | [github.com/wapliss/whatsapp-for-claude](https://github.com/wapliss/whatsapp-for-claude) | [Guide](https://wapliss.com/en/claude) |
+| ChatGPT | ChatGPT web and desktop | ChatGPT plugin (Agent Plugins) / custom MCP connector | [github.com/wapliss/whatsapp-for-chatgpt](https://github.com/wapliss/whatsapp-for-chatgpt) | [Guide](https://wapliss.com/en/chatgpt) |
+| Gemini | Gemini app, Gemini CLI, Antigravity | Connected app, Gemini CLI extension, Antigravity plugin | [github.com/wapliss/whatsapp-for-gemini](https://github.com/wapliss/whatsapp-for-gemini) | [Guide](https://wapliss.com/en/gemini) |
+| DeepSeek | DeepSeek Harness (dsh) | dsh bundle | [github.com/wapliss/whatsapp-for-deepseek](https://github.com/wapliss/whatsapp-for-deepseek) | [Guide](https://wapliss.com/en/deepseek) |
+| GitHub Copilot | VS Code, Copilot CLI, Copilot app | Agent Plugins 1.0 | [github.com/wapliss/whatsapp-for-copilot](https://github.com/wapliss/whatsapp-for-copilot) | [Guide](https://wapliss.com/en/copilot) |
+| Grok | Grok Build, grok.com connectors, xAI API | Grok Build plugin / custom MCP connector | [github.com/wapliss/whatsapp-for-grok](https://github.com/wapliss/whatsapp-for-grok) | [Guide](https://wapliss.com/en/grok) |
 | **Perplexity** | Perplexity web, desktop and mobile, Perplexity Computer | Custom plugin / custom remote connector | this repository | [Guide](https://wapliss.com/en/perplexity) |
-| Microsoft 365 Copilot | Microsoft 365 Copilot (work accounts), Teams, Outlook | Declarative agent with a remote MCP action | [github.com/proteuscrypto/wapliss-for-m365-copilot](https://github.com/proteuscrypto/wapliss-for-m365-copilot) | [Guide](https://wapliss.com/en/whatsapp-mcp) |
+| Microsoft 365 Copilot | Microsoft 365 Copilot (work accounts), Teams, Outlook | Declarative agent with a remote MCP action | [github.com/wapliss/whatsapp-for-m365-copilot](https://github.com/wapliss/whatsapp-for-m365-copilot) | [Guide](https://wapliss.com/en/whatsapp-mcp) |
 | Any MCP client | Clients with remote MCP (Streamable HTTP) | OAuth 2.1, or a personal API key | [wapliss.com/en/whatsapp-mcp](https://wapliss.com/en/whatsapp-mcp) | [Guide](https://wapliss.com/en/whatsapp-mcp) |
 
 ## Credits and support
@@ -301,7 +301,7 @@ the same 16 tools, voice-note transcripts and photo descriptions.
   ([GitHub](https://github.com/netdigitaltech)), the company that created and owns
   [Wapliss](https://wapliss.com/). NetDigitalTech builds web, mobile and AI
   applications. Albuquerque, New Mexico, USA · commerce@netdigitaltech.com
-- Support: [open an issue](https://github.com/proteuscrypto/wapliss-for-perplexity/issues) in this repository.
+- Support: [open an issue](https://github.com/wapliss/whatsapp-for-perplexity/issues) in this repository.
 - Integration guide: [wapliss.com/en/perplexity](https://wapliss.com/en/perplexity)
 
 
