@@ -112,7 +112,7 @@ def static():
 
     readme = (ROOT / "README.md").read_text(encoding="utf-8")
     check("README: GitHub import URL, connector URL and creator",
-          "https://github.com/proteuscrypto/wapliss-for-perplexity" in readme
+          "https://github.com/wapliss/whatsapp-for-perplexity" in readme
           and "https://wapliss.com/mcp/v1" in readme and "netdigitaltech" in readme)
     changelog = (ROOT / "CHANGELOG.md").read_text(encoding="utf-8")
     check("CHANGELOG has the current version", f"## {m.get('version')} " in changelog, m.get("version"))
